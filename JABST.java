@@ -102,10 +102,10 @@ public class JABST {
 
         while (true) {
         	System.out.println("----Emergency Response System----");
-            System.out.println("\n1. Add Case");
-            System.out.println("2. Show Cases (Heap)");
-            System.out.println("3. Show Cases (BST Sorted)");
-            System.out.println("4. Process Urgent Case");
+            System.out.println("\n1. Add Case: ");
+            System.out.println("2. Show Cases: ");
+            System.out.println("3. Show Cases: ");
+            System.out.println("4. Process Urgent Case: ");
             System.out.println("5. Exit");
             int ch = sc.nextInt(); sc.nextLine();
 
